@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Світлодіоди в нашому житті</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Світлодіоди в нашому житті</h1>
+    <p>Як LED-технології роблять світ яскравішим та веселішим</p>
+</header>
+
+<nav>
+    <a href="#about">Про LED</a>
+    <a href="#advantages">Переваги</a>
+    <a href="#usage">Використання</a>
+    <a href="#demo">Гра та гірлянда</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>Що таке світлодіод?</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/LED%2C_5mm%2C_green_%28en%29.jpg/640px-LED%2C_5mm%2C_green_%28en%29.jpg" class="led-img" alt="LED">
+    <p>Світлодіод — напівпровідниковий компонент, що світиться при проходженні струму. Вони використовуються у всьому: від лампочок до автомобілів та гірлянд.</p>
+</section>
+
+<section id="advantages" class="section dark">
+    <h2>Переваги світлодіодів</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Енергоефективність</h3>
+            <p>LED споживають у 8–10 разів менше енергії, дозволяючи економити на електриці та підтримувати екологію.</p>
+        </div>
+        <div class="card">
+            <h3>Довговічність</h3>
+            <p>LED працюють до 50 000 годин, повільно зменшуючи яскравість, тому їх не потрібно часто замінювати.</p>
+        </div>
+        <div class="card">
+            <h3>Безпека та екологія</h3>
+            <p>Не містять ртуті, не нагріваються, безпечні для дітей і людей, а також підлягають переробці.</p>
+        </div>
+        <div class="card">
+            <h3>Багатство кольорів</h3>
+            <p>LED підтримують мільйони кольорів та анімацій, підходять для гірлянд, шоу та декоративного освітлення.</p>
+        </div>
+        <div class="card">
+            <h3>Міцність</h3>
+            <p>LED витримують удари, вібрації та холод, їх можна використовувати на вулиці, у техніці та транспорті.</p>
+        </div>
+        <div class="card">
+            <h3>Миттєве світло</h3>
+            <p>LED загоряються на 100% яскравості відразу після ввімкнення, без мерехтіння та розігріву.</p>
+        </div>
+    </div>
+</section>
+
+<section id="usage" class="section">
+    <h2>Де використовують?</h2>
+    <ul class="usage-list">
+        <li>Освітлення</li>
+        <li>Техніка</li>
+        <li>Автомобілі</li>
+        <li>Реклама</li>
+        <li>Гаджети</li>
+        <li>Гірлянди 🎄</li>
+    </ul>
+</section>
+
+<section id="demo" class="section dark">
+    <h2>Міні-гра з гірляндою</h2>
+    <p class="game-info">Натискай на лампочки гірлянди, щоб запалити всі. Підключи провід до розетки спочатку!</p>
+
+    <div class="plug-area">
+        <div id="socket"></div>
+        <div id="plug" draggable="true"></div>
+    </div>
+
+    <div class="garland-wrapper">
+        <svg class="wire" width="500" height="80">
+            <path d="M10 40 Q 250 10 490 40" stroke="#333" stroke-width="4" fill="none"/>
+        </svg>
+        <div class="garland game" id="gameGarland">
+            <div class="bulb red" data-on="0"></div>
+            <div class="bulb yellow" data-on="0"></div>
+            <div class="bulb green" data-on="0"></div>
+            <div class="bulb blue" data-on="0"></div>
+            <div class="bulb pink" data-on="0"></div>
+        </div>
+    </div>
+
+    <div id="winMessage" class="win hidden">🎉 Ти переміг! Гірлянда запалилася! 🎉</div>
+    <div id="fireworks" class="hidden"></div>
+</section>
+
+<footer>
+    <p>© 2025 Світ LED технологій</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
